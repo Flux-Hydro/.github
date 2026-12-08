@@ -1,329 +1,336 @@
 
-<!-- BANNER PRINCIPAL -->
+<!-- FLUXHYDRO | INSTITUTIONAL PROFILE -->
 
-<p align="center">
+<div align="center">
+
   <img src="fluxhydro.jpg" width="100%" alt="FluxHydro">
-</p>
 
-<h1 align="center">💧 FluxHydro</h1>
+  <br>
 
-<h3 align="center">
-  Tecnologia, sustentabilidade e inovação.
-</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=22&duration=3500&pause=1200&color=72AFC0&center=true&vCenter=true&width=700&lines=O+futuro+flui+atrav%C3%A9s+da+tecnologia.;Technology+for+a+blue+future.;Cada+gota+importa." alt="FluxHydro">
 
-<p align="center">
-  <i>Transformando pequenas atitudes diárias em grandes impactos para o planeta.</i>
-</p>
+  <br>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-145A78?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaFX-Interface-176783?style=for-the-badge">
-  <img src="https://img.shields.io/badge/MySQL-Database-397F99?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/JDBC-Persistence-5798AD?style=for-the-badge">
-  <img src="https://img.shields.io/badge/GitHub-Versionamento-145A78?style=for-the-badge&logo=github&logoColor=white">
-</p>
+  <samp>TECNOLOGIA · INOVAÇÃO · SUSTENTABILIDADE</samp>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/POO-2026.2-176783?style=flat-square">
-  <img src="https://img.shields.io/badge/Projetos-3-72AFC0?style=flat-square">
-  <img src="https://img.shields.io/badge/Equipe-3_integrantes-145A78?style=flat-square">
-  <img src="https://img.shields.io/badge/Status-Etapa_final-397F99?style=flat-square">
-</p>
+  <br><br>
 
-<p align="center">
-  <a href="#-sobre-nós">Sobre nós</a> •
-  <a href="#-nossos-projetos">Projetos</a> •
-  <a href="#-tecnologias">Tecnologias</a> •
-  <a href="#-arquitetura-e-integração">Arquitetura</a> •
-  <a href="#-nossa-equipe">Equipe</a> •
-  <a href="#-contato">Contato</a>
-</p>
+  <img src="https://img.shields.io/badge/JAVA-21-145A78?style=flat-square&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/JAVAFX-176783?style=flat-square">
+  <img src="https://img.shields.io/badge/MYSQL-397F99?style=flat-square&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/JDBC-145A78?style=flat-square">
+  <img src="https://img.shields.io/badge/GIT-176783?style=flat-square&logo=git&logoColor=white">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145A78,100:72AFC0&height=75&section=footer" width="100%">
+  <br><br>
 
-<!-- SOBRE A FLUXHYDRO -->
+  <a href="#01--nosso-propósito">Propósito</a>
+  &nbsp; / &nbsp;
+  <a href="#02--ecossistema-fluxhydro">Ecossistema</a>
+  &nbsp; / &nbsp;
+  <a href="#03--engenharia-e-tecnologia">Tecnologia</a>
+  &nbsp; / &nbsp;
+  <a href="#07--quem-somos">Equipe</a>
 
-## 🌊 Sobre nós
+</div>
 
-A **FluxHydro** é uma startup acadêmica que une tecnologia, sustentabilidade e responsabilidade socioambiental para desenvolver soluções que incentivem o consumo consciente de água.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E2B,50:145A78,100:72AFC0&height=90&section=footer" width="100%">
 
-Criada durante a disciplina de **Programação Orientada a Objetos — 2026.2**, a organização reúne três aplicações integradas, desenvolvidas de maneira evolutiva e colaborativa.
+## 01 — Nosso propósito
 
-Nosso principal projeto, o **Gota+**, busca transformar a relação das pessoas com o consumo de água, permitindo o acompanhamento de hábitos, o registro de atividades e a definição de metas.
+> Acreditamos que a tecnologia pode transformar a maneira como nos relacionamos com os recursos naturais.
 
-<h3 align="center">
-  Cada gota importa. Cada atitude transforma.
-</h3>
+A **FluxHydro** é uma startup acadêmica que conecta desenvolvimento de software, inovação e responsabilidade socioambiental.
 
----
+Nossa proposta é utilizar a tecnologia para incentivar hábitos mais conscientes, tornando o acompanhamento do consumo de água uma experiência simples, acessível e significativa.
 
-<!-- PROJETOS -->
+Desenvolvida durante a disciplina de **Programação Orientada a Objetos — 2026.2**, a FluxHydro reúne diferentes aplicações em um ecossistema integrado.
 
-## 🚀 Nossos projetos
+<br>
 
-<p align="center">
-  Três aplicações. Uma identidade. Um projeto integrado.
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h1>03</h1>
+      <samp>APLICAÇÕES</samp>
+    </td>
+    <td align="center" width="33%">
+      <h1>01</h1>
+      <samp>ECOSSISTEMA</samp>
+    </td>
+    <td align="center" width="33%">
+      <h1>2026</h1>
+      <samp>NOSSA JORNADA</samp>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Nossa essência
 
 <table>
   <tr>
-    <td width="33%" align="center">
-      <h1>🔐</h1>
-      <h3>Sistema de Login</h3>
-      <p>Autenticação, validação de acesso e integração das aplicações.</p>
+    <td width="50%" valign="top">
+      <h3>MISSÃO</h3>
+      <p>Transformar a economia de água em um hábito simples e mensurável por meio da tecnologia, incentivando atitudes conscientes e gerando impacto positivo.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>VISÃO</h3>
+      <p>Contribuir para um futuro em que a tecnologia e a sustentabilidade caminhem juntas, promovendo a preservação dos recursos hídricos.</p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+  <samp>SUSTENTABILIDADE · PROPÓSITO · ACESSIBILIDADE</samp>
+
+  <br>
+
+  <samp>RESPONSABILIDADE · ENGAJAMENTO · COLABORAÇÃO</samp>
+
+</div>
+
+<br>
+
+---
+
+## 02 — Ecossistema FluxHydro
+
+Três aplicações desenvolvidas separadamente, conectadas por uma mesma identidade e uma estrutura integrada.
+
+<br>
+
+<table>
+  <tr>
+    <td width="18%" align="center">
+      <h1>01</h1>
+      <img src="https://img.icons8.com/fluency-systems-regular/96/72AFC0/lock.png" width="65">
+    </td>
+    <td width="82%">
+      <h2>Sistema de Login</h2>
+      <i>Conectando experiências.</i>
+      <p>Responsável pela autenticação e pelo acesso centralizado às aplicações da FluxHydro.</p>
+      <p>Validação de acesso · Interface gráfica · Tela de seleção · Integração</p>
       <a href="https://github.com/Flux-Hydro/Sistema-de-Login">
-        <img src="https://img.shields.io/badge/Acessar_projeto-145A78?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <h1>📒</h1>
-      <h3>Agenda de Contatos</h3>
-      <p>Organização e gerenciamento de contatos com persistência de dados.</p>
-      <a href="https://github.com/Flux-Hydro/Agenda-de-Contatos">
-        <img src="https://img.shields.io/badge/Acessar_projeto-176783?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%" align="center">
-      <h1>💧</h1>
-      <h3>Gota+</h3>
-      <p>Monitoramento do consumo de água e incentivo à sustentabilidade.</p>
-      <a href="https://github.com/Flux-Hydro/Gota-Mais">
-        <img src="https://img.shields.io/badge/Acessar_projeto-397F99?style=for-the-badge&logo=github&logoColor=white">
+        <img src="https://img.shields.io/badge/EXPLORAR_REPOSITÓRIO-145A78?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
   </tr>
-</table>
-
-### 🔐 Sistema de Login
-
-Responsável pelo acesso inicial ao ambiente FluxHydro e pela navegação entre as aplicações.
-
-- Autenticação de usuário;
-- Validação dos campos de acesso;
-- Interface gráfica personalizada;
-- Tela de seleção de aplicações;
-- Integração com a Agenda de Contatos e o Gota+.
-
-### 📒 Agenda de Contatos
-
-Desenvolvida para facilitar a organização das informações de contatos pessoais.
-
-- Cadastro de contatos;
-- Listagem e pesquisa;
-- Alteração de informações;
-- Exclusão de contatos;
-- Interface gráfica em JavaFX;
-- Persistência de dados com MySQL.
-
-### 💧 Gota+ — Projeto livre
-
-Nossa principal solução voltada à conscientização sobre o consumo doméstico de água.
-
-- Cadastro e autenticação de usuários;
-- Cadastro de residência e moradores;
-- Registro de atividades de consumo;
-- Estimativa do consumo em litros;
-- Acompanhamento dos registros;
-- Definição de metas de consumo.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145A78,100:72AFC0&height=65&section=footer" width="100%">
-
-<!-- IDENTIDADE -->
-
-## 🌱 Nossa essência
-
-<table>
   <tr>
-    <td width="50%" align="center">
-      <h2>🎯 Missão</h2>
-      <p>Usar a tecnologia para transformar a economia de água em um hábito simples e mensurável, incentivando atitudes conscientes e gerando impacto socioambiental positivo.</p>
+    <td align="center">
+      <h1>02</h1>
+      <img src="https://img.icons8.com/fluency-systems-regular/96/72AFC0/contact-card.png" width="65">
     </td>
-    <td width="50%" align="center">
-      <h2>👁️ Visão</h2>
-      <p>Ser referência em tecnologia socioambiental, contribuindo para a preservação dos recursos hídricos e para a construção de hábitos mais sustentáveis nos lares.</p>
+    <td>
+      <h2>Agenda de Contatos</h2>
+      <i>Organizando conexões.</i>
+      <p>Uma aplicação destinada ao gerenciamento de contatos pessoais, com interface gráfica e persistência de informações.</p>
+      <p>Cadastro · Listagem · Pesquisa · Alteração · Exclusão</p>
+      <a href="https://github.com/Flux-Hydro/Agenda-de-Contatos">
+        <img src="https://img.shields.io/badge/EXPLORAR_REPOSITÓRIO-176783?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h1>03</h1>
+      <img src="https://img.icons8.com/fluency-systems-regular/96/72AFC0/water.png" width="65">
+    </td>
+    <td>
+      <h2>Gota+</h2>
+      <i>Transformando hábitos. Preservando o futuro.</i>
+      <p>Nossa principal solução, desenvolvida para auxiliar no monitoramento do consumo doméstico de água e incentivar hábitos sustentáveis.</p>
+      <p>Usuários · Residências · Registro de consumo · Estimativas · Metas</p>
+      <a href="https://github.com/Flux-Hydro/Gota-Mais">
+        <img src="https://img.shields.io/badge/EXPLORAR_REPOSITÓRIO-397F99?style=for-the-badge&logo=github&logoColor=white">
+      </a>
     </td>
   </tr>
 </table>
 
-### 💡 Nossos valores
+<br>
 
-| | Valor | Nosso compromisso |
-|:---:|---|---|
-| 🌱 | **Sustentabilidade** | Incentivar o uso consciente dos recursos naturais. |
-| 💡 | **Propósito** | Desenvolver tecnologia com impacto positivo. |
-| ♿ | **Acessibilidade** | Criar soluções simples e acessíveis. |
-| ⚙️ | **Engajamento** | Estimular mudanças de hábitos. |
-| 💙 | **Responsabilidade** | Considerar o impacto ambiental e social. |
-| 🤝 | **Colaboração** | Valorizar o trabalho em equipe. |
-
----
-
-<!-- TECNOLOGIAS -->
-
-## 🛠️ Tecnologias
-
-<h3 align="center">Nossa stack tecnológica</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,mysql,git,github,eclipse&theme=dark" alt="Tecnologias utilizadas">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaFX-176783?style=for-the-badge">
-  <img src="https://img.shields.io/badge/JDBC-145A78?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Draw.io-397F99?style=for-the-badge&logo=diagramsdotnet&logoColor=white">
-</p>
-
-| Tecnologia | Aplicação no projeto |
-|---|---|
-| **Java 21** | Desenvolvimento das aplicações e regras de negócio. |
-| **JavaFX** | Construção das interfaces gráficas. |
-| **MySQL** | Armazenamento e gerenciamento de dados. |
-| **JDBC** | Comunicação entre Java e o banco de dados. |
-| **Git** | Controle de versões. |
-| **GitHub** | Organização dos repositórios e colaboração. |
-| **Eclipse IDE** | Ambiente de desenvolvimento. |
-| **Draw.io** | Modelagem e elaboração de diagramas. |
-
----
-
-<!-- ARQUITETURA -->
-
-## 🧩 Arquitetura e integração
-
-As aplicações foram desenvolvidas separadamente e posteriormente integradas em um ambiente centralizado.
+<div align="center">
+  <h3>Uma experiência integrada.</h3>
+  <i>Diferentes funcionalidades, conectadas por um mesmo propósito.</i>
+</div>
 
 ```mermaid
 flowchart TD
-    A["🔐 Sistema de Login"] --> B["Tela de Seleção"]
-    B --> C["📒 Agenda de Contatos"]
-    B --> D["💧 Gota+"]
-    C --> E[("MySQL - Agenda")]
-    D --> F[("MySQL - Gota+")]
-    C --> B
-    D --> B
-    B --> A
+    A["Sistema de Login"] --> B["Tela de Seleção"]
+    B --> C["Agenda de Contatos"]
+    B --> D["Gota+"]
+    C --> E[("MySQL")]
+    D --> F[("MySQL")]
 
-    classDef principal fill:#145A78,stroke:#72AFC0,color:#FFFFFF
-    classDef aplicacao fill:#176783,stroke:#B4D8DF,color:#FFFFFF
-    classDef banco fill:#397F99,stroke:#B4D8DF,color:#FFFFFF
+    classDef central fill:#145A78,stroke:#72AFC0,color:#FFFFFF
+    classDef app fill:#176783,stroke:#B4D8DF,color:#FFFFFF
+    classDef database fill:#071E2B,stroke:#72AFC0,color:#B4D8DF
 
-    class A,B principal
-    class C,D aplicacao
-    class E,F banco
+    class A,B central
+    class C,D app
+    class E,F database
 ```
 
-### Programação Orientada a Objetos
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E2B,50:145A78,100:72AFC0&height=65&section=footer" width="100%">
 
-O desenvolvimento dos sistemas envolve a aplicação de conceitos fundamentais de POO:
+## 03 — Engenharia e tecnologia
 
-| Conceito | Aplicação |
-|---|---|
-| Classes e objetos | Representação das entidades dos sistemas. |
-| Encapsulamento | Controle do acesso aos atributos. |
-| Abstração | Representação das informações essenciais. |
-| Herança | Reutilização de estruturas e comportamentos. |
-| Polimorfismo | Sobrescrita e especialização de métodos. |
+<div align="center">
 
-Na Agenda de Contatos, também utilizamos a arquitetura **MVC (Model-View-Controller)** associada ao padrão **DAO (Data Access Object)**, separando as responsabilidades da aplicação.
+  <samp>DESENVOLVIMENTO / ARQUITETURA / PERSISTÊNCIA</samp>
+
+  <br><br>
+
+  <img src="https://skillicons.dev/icons?i=java,mysql,git,github,eclipse&theme=dark" alt="Stack tecnológica">
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/JavaFX-Interface_gráfica-145A78?style=for-the-badge">
+  <img src="https://img.shields.io/badge/JDBC-Persistência-176783?style=for-the-badge">
+
+</div>
+
+<br>
+
+| Tecnologia | Aplicação |
+|:---|:---|
+| `Java 21` | Desenvolvimento e regras de negócio |
+| `JavaFX` | Interfaces gráficas e interação com o usuário |
+| `MySQL` | Gerenciamento de bancos de dados |
+| `JDBC` | Comunicação entre Java e MySQL |
+| `Git` | Controle de versões |
+| `GitHub` | Colaboração e organização |
+| `Eclipse IDE` | Ambiente de desenvolvimento |
+| `Draw.io` | Modelagem e elaboração de diagramas |
+
+### Orientação a objetos
+
+O desenvolvimento das aplicações foi fundamentado nos conceitos de Programação Orientada a Objetos.
+
+```text
+OBJECT-ORIENTED PROGRAMMING
+│
+├── Classes e objetos
+├── Encapsulamento
+├── Abstração
+├── Herança
+├── Polimorfismo
+└── Separação de responsabilidades
+```
+
+Na Agenda de Contatos, a organização do código utiliza a arquitetura **MVC** associada ao padrão **DAO**, separando a interface, o controle das operações, a representação dos dados e o acesso ao banco.
 
 ```mermaid
 flowchart LR
     A[View] --> B[Controller]
-    B --> C[DAO]
-    C --> D[(MySQL)]
-    B --- E[Model]
+    B --- C[Model]
+    B --> D[DAO]
+    D --> E[(MySQL)]
 
-    classDef padrao fill:#145A78,stroke:#72AFC0,color:#FFFFFF
-    class A,B,C,D,E padrao
+    classDef layer fill:#145A78,stroke:#72AFC0,color:#FFFFFF
+    class A,B,C,D,E layer
 ```
+
+<br>
 
 ---
 
-<!-- BANCO DE DADOS -->
+## 04 — Dados e persistência
 
-## 🗄️ Persistência de dados
-
-A modelagem dos bancos de dados foi organizada de acordo com as necessidades de cada aplicação.
+A estrutura dos bancos de dados foi planejada de acordo com as necessidades de cada aplicação.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">📒 Agenda de Contatos</h3>
-      <p><b>Banco:</b> agenda_contatos</p>
-      <ul>
-        <li>tbContato</li>
-      </ul>
+      <h3>Agenda de Contatos</h3>
+      <samp>DATABASE / agenda_contatos</samp>
+      <br><br>
+      <code>tbContato</code>
       <p>Armazenamento e gerenciamento das informações dos contatos.</p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">💧 Gota+</h3>
-      <p><b>Banco:</b> gotamais</p>
-      <ul>
-        <li>usuarios</li>
-        <li>residencias</li>
-        <li>consumos</li>
-        <li>metas</li>
-      </ul>
-      <p>Armazenamento dos usuários, residências, registros e metas de consumo.</p>
+      <h3>Gota+</h3>
+      <samp>DATABASE / gotamais</samp>
+      <br><br>
+      <code>usuarios</code><br>
+      <code>residencias</code><br>
+      <code>consumos</code><br>
+      <code>metas</code>
+      <p>Organização das informações relacionadas ao monitoramento do consumo de água.</p>
     </td>
   </tr>
 </table>
 
-A documentação da modelagem inclui:
+A modelagem inclui diagramas entidade-relacionamento, diagramas lógicos, scripts SQL e relacionamentos entre tabelas por meio de chaves primárias e estrangeiras.
 
-- Diagramas Entidade-Relacionamento (DER);
-- Diagramas Lógicos (DL);
-- Scripts SQL;
-- Chaves primárias e estrangeiras.
+<br>
 
 ---
 
-<!-- EVOLUÇÃO -->
+## 05 — Uma jornada em constante evolução
 
-## 📈 Nossa evolução
+> Grandes resultados começam com pequenas mudanças.
 
-O desenvolvimento da FluxHydro ocorreu de maneira incremental, acompanhando os conhecimentos adquiridos durante a disciplina.
+O desenvolvimento da FluxHydro ocorreu de maneira incremental, acompanhando a evolução dos conhecimentos adquiridos durante a disciplina.
 
 ```mermaid
-flowchart TD
-    A["01 — Planejamento"] --> B["02 — Implementações iniciais"]
-    B --> C["03 — Evolução das funcionalidades"]
-    C --> D["04 — Interfaces gráficas"]
-    D --> E["05 — Persistência de dados"]
-    E --> F["06 — Integração dos sistemas"]
-    F --> G["07 — Documentação e testes"]
+flowchart LR
+    A[Planejamento] --> B[Desenvolvimento]
+    B --> C[Interfaces]
+    C --> D[Persistência]
+    D --> E[Integração]
 
-    classDef etapa fill:#145A78,stroke:#72AFC0,color:#FFFFFF
-    class A,B,C,D,E,F,G etapa
+    classDef journey fill:#145A78,stroke:#72AFC0,color:#FFFFFF
+    class A,B,C,D,E journey
 ```
 
-Utilizamos o Git e o GitHub para registrar a evolução dos projetos por meio de commits, branches, merges e pull requests.
+<br>
+
+| Etapa | Desenvolvimento |
+|:---:|:---|
+| `01` | Planejamento e levantamento de requisitos |
+| `02` | Implementações iniciais |
+| `03` | Evolução das funcionalidades |
+| `04` | Construção das interfaces gráficas |
+| `05` | Modelagem e persistência de dados |
+| `06` | Integração das aplicações |
+| `07` | Documentação e testes |
+
+O histórico dos repositórios registra as contribuições da equipe por meio de commits, branches, merges e pull requests.
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/DEVELOPMENT-INCREMENTAL-145A78?style=for-the-badge">
+  <img src="https://img.shields.io/badge/VERSION_CONTROL-GIT-176783?style=for-the-badge">
+
+</div>
+
+<br>
 
 ---
 
-<!-- DOCUMENTAÇÃO -->
+## 06 — Design e documentação
 
-## 📚 Documentação
-
-O projeto conta com documentação técnica e visual distribuída entre seus três repositórios.
+Cada etapa do desenvolvimento foi acompanhada pela produção de materiais técnicos e visuais.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎨 Design e UI/UX</h3>
+      <h3>01 / Design</h3>
       <ul>
+        <li>Identidade visual</li>
         <li>Wireframes</li>
         <li>Mockups</li>
         <li>Protótipos</li>
-        <li>Identidade visual</li>
         <li>Evolução das interfaces</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>📐 Modelagem</h3>
+      <h3>02 / Modelagem</h3>
       <ul>
-        <li>Diagramas de classes UML</li>
+        <li>Diagramas de classes</li>
         <li>Diagramas de casos de uso</li>
         <li>Fluxogramas</li>
         <li>Diagramas DER</li>
@@ -332,143 +339,152 @@ O projeto conta com documentação técnica e visual distribuída entre seus tr�
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>💻 Desenvolvimento</h3>
+    <td valign="top">
+      <h3>03 / Desenvolvimento</h3>
       <ul>
         <li>Código-fonte</li>
         <li>Scripts SQL</li>
         <li>Histórico de versões</li>
-        <li>Arquivos README</li>
+        <li>Documentação técnica</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎥 Materiais de apoio</h3>
+    <td valign="top">
+      <h3>04 / Conhecimento</h3>
       <ul>
         <li>Vídeos</li>
         <li>Tutoriais</li>
         <li>Referências</li>
-        <li>Documentos complementares</li>
+        <li>Materiais de apoio</li>
       </ul>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145A78,100:72AFC0&height=65&section=footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E2B,50:145A78,100:72AFC0&height=65&section=footer" width="100%">
 
-<!-- EQUIPE -->
+## 07 — Quem somos
 
-## 👥 Nossa equipe
+<div align="center">
 
-<p align="center">
-  Diferentes habilidades, um mesmo propósito.
-</p>
+  <h3>Different minds. One purpose.</h3>
 
-<table>
+  <i>Diferentes habilidades, um mesmo propósito.</i>
+
+</div>
+
+<br>
+
+<table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td width="33%" align="center">
       <a href="https://github.com/deboramoota">
-        <img src="https://github.com/deboramoota.png" width="110px" alt="Débora">
+        <img src="https://github.com/deboramoota.png" width="120">
       </a>
       <h3>Débora Ribeiro Mota</h3>
-      <p>🎨 Front-End e UI/UX</p>
+      <samp>FRONT-END</samp>
+      <br>
+      <samp>UI/UX DESIGN</samp>
+      <br><br>
       <a href="https://github.com/deboramoota">
-        <img src="https://img.shields.io/badge/GitHub-145A78?style=for-the-badge&logo=github&logoColor=white">
+        <img src="https://img.shields.io/badge/GITHUB-145A78?style=flat-square&logo=github&logoColor=white">
       </a>
     </td>
-    <td align="center" width="33%">
+    <td width="33%" align="center">
       <a href="https://github.com/will-b2009">
-        <img src="https://github.com/will-b2009.png" width="110px" alt="William">
+        <img src="https://github.com/will-b2009.png" width="120">
       </a>
       <h3>José William Bezerra Bonfim Neto</h3>
-      <p>⚙️ Back-End</p>
+      <samp>BACK-END</samp>
+      <br>
+      <samp>DEVELOPMENT</samp>
+      <br><br>
       <a href="https://github.com/will-b2009">
-        <img src="https://img.shields.io/badge/GitHub-145A78?style=for-the-badge&logo=github&logoColor=white">
+        <img src="https://img.shields.io/badge/GITHUB-145A78?style=flat-square&logo=github&logoColor=white">
       </a>
     </td>
-    <td align="center" width="33%">
+    <td width="33%" align="center">
       <a href="https://github.com/liviacasttro">
-        <img src="https://github.com/liviacasttro.png" width="110px" alt="Lívia">
+        <img src="https://github.com/liviacasttro.png" width="120">
       </a>
       <h3>Lívia Martins de Castro</h3>
-      <p>🗄️ Banco de Dados</p>
+      <samp>DATABASE</samp>
+      <br>
+      <samp>DATA MANAGEMENT</samp>
+      <br><br>
       <a href="https://github.com/liviacasttro">
-        <img src="https://img.shields.io/badge/GitHub-145A78?style=for-the-badge&logo=github&logoColor=white">
+        <img src="https://img.shields.io/badge/GITHUB-145A78?style=flat-square&logo=github&logoColor=white">
       </a>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  A equipe também colabora nas atividades de integração, testes, documentação e versionamento.
-</p>
-
----
-
-<!-- STATUS -->
-
-## 📌 Status do projeto
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Etapa_final_de_desenvolvimento-176783?style=for-the-badge">
-</p>
-
-A FluxHydro representa a aplicação prática dos conhecimentos adquiridos durante a disciplina de Programação Orientada a Objetos.
-
-### Resultados do desenvolvimento
-
-- [x] Planejamento das aplicações
-- [x] Desenvolvimento do Sistema de Login
-- [x] Desenvolvimento da Agenda de Contatos
-- [x] Desenvolvimento do Gota+
-- [x] Construção das interfaces gráficas
-- [x] Modelagem dos bancos de dados
-- [x] Versionamento dos sistemas
-- [x] Documentação técnica e visual
-- [ ] Validação final do ambiente integrado
-
-### 🔮 Perspectivas futuras
-
-- Aprimoramento da segurança;
-- Expansão das funcionalidades;
-- Relatórios de consumo mais completos;
-- Sistema de recompensas e incentivos;
-- Novos recursos de conscientização ambiental.
-
----
-
-<!-- CONTATO -->
-
-## 📬 Contato
-
-<p align="center">
-  Entre em contato e conheça mais sobre nosso projeto.
-</p>
-
-<p align="center">
-  <a href="mailto:fluxhydro.tech@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-145A78?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://github.com/Flux-Hydro">
-    <img src="https://img.shields.io/badge/GitHub-176783?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-<!-- RODAPÉ -->
-
-<br>
-
 <div align="center">
 
-  <h1>💧 FluxHydro</h1>
-
-  <h3>CADA GOTA IMPORTA</h3>
-
-  <p><b>Tecnologia para economizar hoje e preservar o amanhã.</b></p>
-
-  <p><i>Pequenas atitudes. Grandes impactos.</i></p>
-
-  <sub>Desenvolvido pela equipe FluxHydro • POO 2026.2</sub>
+  A equipe também colabora nas atividades de integração, documentação, testes e versionamento.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145A78,50:176783,100:72AFC0&height=120&section=footer" width="100%">
+<br>
+
+---
+
+## 08 — O futuro continua fluindo
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/STATUS-ETAPA_FINAL-176783?style=for-the-badge">
+
+  <br><br>
+
+</div>
+
+A FluxHydro representa a aplicação prática dos conhecimentos adquiridos durante a disciplina de Programação Orientada a Objetos.
+
+O projeto encontra-se na etapa final de desenvolvimento acadêmico, com foco na integração, documentação e validação das aplicações.
+
+### Próximos horizontes
+
+- Aprimoramento da segurança e autenticação;
+- Expansão das funcionalidades;
+- Relatórios de consumo mais completos;
+- Novos recursos de conscientização ambiental;
+- Sistema de recompensas e incentivo;
+- Aprimoramento da experiência do usuário.
+
+<br>
+
+---
+
+<div align="center">
+
+  <samp>LET'S CONNECT</samp>
+
+  <h2>Conecte-se com a FluxHydro.</h2>
+
+  <a href="mailto:fluxhydro.tech@gmail.com">
+    <img src="https://img.shields.io/badge/E--MAIL-145A78?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+
+  <a href="https://github.com/Flux-Hydro">
+    <img src="https://img.shields.io/badge/GITHUB-176783?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <img src="https://img.icons8.com/fluency-systems-regular/96/72AFC0/water.png" width="65">
+
+  <h1>FluxHydro</h1>
+
+  <samp>C A D A &nbsp; G O T A &nbsp; I M P O R T A</samp>
+
+  <br><br>
+
+  <i>Tecnologia para economizar hoje e preservar o amanhã.</i>
+
+  <br><br>
+
+  <sub>FLUXHYDRO © 2026 | PROGRAMAÇÃO ORIENTADA A OBJETOS</sub>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071E2B,50:145A78,100:72AFC0&height=140&section=footer" width="100%">
