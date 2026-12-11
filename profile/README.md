@@ -381,7 +381,7 @@ O projeto conta com documentação técnica e visual distribuída entre seus tr�
       </a>
       <h3>José William Bezerra Bonfim Neto</h3>
       <p>⚙️ Back-End</p>
-      <a href="https://github.com/will-b2009">
+      <a href="https:https://github.com/williambonfimm">
         <img src="https://img.shields.io/badge/GitHub-145A78?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
