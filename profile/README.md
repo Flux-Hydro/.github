@@ -1,4 +1,3 @@
-
 <!-- BANNER PRINCIPAL -->
 
 <p align="center">
@@ -27,7 +26,7 @@
   <img src="https://img.shields.io/badge/POO-2026.2-176783?style=flat-square">
   <img src="https://img.shields.io/badge/Projetos-3-72AFC0?style=flat-square">
   <img src="https://img.shields.io/badge/Equipe-3_integrantes-145A78?style=flat-square">
-  <img src="https://img.shields.io/badge/Status-Etapa_final-397F99?style=flat-square">
+  <img src="https://img.shields.io/badge/Status-Concluído-397F99?style=flat-square">
 </p>
 
 <p align="center">
@@ -376,12 +375,12 @@ O projeto conta com documentação técnica e visual distribuída entre seus tr�
       </a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/will-b2009">
-        <img src="https://github.com/will-b2009.png" width="110px" alt="William">
+      <a href="https://github.com/williambonfimm">
+        <img src="https://github.com/williambonfimm.png" width="110px" alt="William">
       </a>
       <h3>José William Bezerra Bonfim Neto</h3>
       <p>⚙️ Back-End</p>
-      <a href="https:https://github.com/williambonfimm">
+      <a href="https://github.com/williambonfimm">
         <img src="https://img.shields.io/badge/GitHub-145A78?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
@@ -409,7 +408,7 @@ O projeto conta com documentação técnica e visual distribuída entre seus tr�
 ## 📌 Status do projeto
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Etapa_final_de_desenvolvimento-176783?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Desenvolvimento_concluído-176783?style=for-the-badge">
 </p>
 
 A FluxHydro representa a aplicação prática dos conhecimentos adquiridos durante a disciplina de Programação Orientada a Objetos.
@@ -424,7 +423,8 @@ A FluxHydro representa a aplicação prática dos conhecimentos adquiridos duran
 - [x] Modelagem dos bancos de dados
 - [x] Versionamento dos sistemas
 - [x] Documentação técnica e visual
-- [ ] Validação final do ambiente integrado
+- [x] Integração dos três sistemas
+- [x] Validação final do ambiente integrado
 
 ### 🔮 Perspectivas futuras
 
